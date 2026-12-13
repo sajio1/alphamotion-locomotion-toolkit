@@ -1,3 +1,5 @@
+> **Current platform handoff:** For the deployed Manipulation / Locomotion / Robot Enigma services, use the [ArenaLabs Motion Workbench handoff](https://github.com/sajio1/arenalabs-motion-workbench/blob/cloud-handoff-2026-12-13/docs/HANDOFF.md). Code, pinned model assets and source-input downloads are documented there. This repository preserves its earlier standalone toolkit implementation; it is not the current cloud server snapshot. No converted robot motions are added by this handoff.
+
 # AlphaMotion Locomotion Toolkit
 
 Data adapters -> canonical MotionClip -> AlphaMotion model -> native joint
